@@ -3,7 +3,7 @@
 ### Direct url to single elements
 The information collected for a **study** can be reached with a URL of this format:
 
-`https://crmdr.ecrin.org/mdmrmine/share/study:study_identifier`
+`https://crmdr.ecrin.org/mdrmine/share/study:study_identifier`
 
 `e.g. `
 `https://crmdr.ecrin.org/mdrmine/share/study%3AISRCTN66541317`
