@@ -61,7 +61,7 @@ for row in query.rows():
         row["studies.informedConsentForms.title"], row["studies.ageGroup"])
 ```
 
-_**Note**: in order to use most web services you need to obtain a token, and for doing so you should create an account in the application.___
+_**Note**: in order to use most web services you need to obtain a token, and for doing so you should create an account in the application.__
 
 
 
