@@ -13,5 +13,7 @@ or for example the ones with a condition containing the word 'heart', all the re
 
 https://crmdr.ecrin.org/mdrmine/service/template/results?name=cond_consentform&constraint1=StudyCondition.term&op1=CONTAINS&value1=heart&format=json
 
-you can modify the actual query (add/drop columns
+you can modify the actual query (add/drop columns, change conditions, ordering etc) by viewing in the UI the results in their table and using the various buttons provided. One gives you also the code necessary to produce the same result, as an example here the python code for the last query
+[query.py](https://github.com/user-attachments/files/32850682/query.py)
+
 
